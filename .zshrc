@@ -108,7 +108,7 @@ ipmbtool() {
 
 forget_host() {
     ssh-keygen -f "${HOME}/.ssh/known_hosts" -R "$1"
-    IP_ADDR=$(dig +short @nethserver $1)
+    IP_ADDR=$(dig +short $1)
     if [ -n "$IP_ADDR" ]; then
         ssh-keygen -f "${HOME}/.ssh/known_hosts" -R "$IP_ADDR"
     fi
