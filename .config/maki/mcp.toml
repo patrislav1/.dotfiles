@@ -1,0 +1,7 @@
+[mcp.clangd]
+# paths are relative to project root; maki has to be launched from project root
+# seed file can be one arbitrary C file from the source tree (required to make clangd build the index)
+command = ["clangd-mcp", "--clangd", "clangd-20"]
+enabled = true
+always_load = true
+
